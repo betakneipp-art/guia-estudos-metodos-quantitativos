@@ -14,21 +14,18 @@ O foco recai sobre a **Pesquisa Operacional** e **Otimização**, pilares essenc
 
 ## 📚 Curadoria de Fontes (Input de Dados)
 Para alimentar o NotebookLM, selecionei fontes que equilibram teoria e prática:
-1. **Material Didático Estácio**: Apostilas de aulas sobre Programação Linear.
+1. **Material Didático Estácio** - Apostilas de aulas sobre Programação Linear:
     **https://estudante.estacio.br/disciplinas/estacio_14249914/conteudos/e546d4b7-2f59-4068-b3b6-a30cd250e38f?tema=01330**
-3. **Artigo Acadêmico**: "Introdução à Pesquisa Operacional" (Fontes abertas).
+3. **Artigo Acadêmico** - "Introdução à Pesquisa Operacional":
    **https://faculdade.grancursosonline.com.br/blog/metodos-quantitativos/**
    **https://monografias.brasilescola.uol.com.br/administracao-financas/metodos-quantidativos-como-apoio-estrategia-negocios.htm**
    **https://www.google.com/url?sa=E&q=https%3A%2F%2Fwww.infoescola.com%2Fmatematica%2Festatistica%2F**
    **https://www.google.com/url?sa=E&q=https%3A%2F%2Feaesp.fgv.br%2Fsites%2Feaesp.fgv.br%2Ffiles%2Fementa_-_metodos_quantitativos_i_-_grad_-_2022.pdf**
-4. **Documentação Técnica**: Manuais sobre o Algoritmo Simplex e Modelagem.
+4. **Documentação Técnica** - Manuais sobre o Algoritmo Simplex e Modelagem:
    **repositorio.ifsp.edu.br/bitstreams/25012511-0509-43ec-b802-bd76cc90da33/download**
-6. **Curadoria de Vídeos**: Seleção de aulas do YouTube focadas em resolução de problemas de transportes e estoque
+6. **Curadoria de Vídeos** - Seleção de aulas do YouTube focadas em resolução de problemas de transportes e estoque:
    **https://www.youtube.com/watch?v=EC65VvejhUI**
    **https://www.youtube.com/watch?v=_wJUzN8MoMg&list=PLVWA23fHCKz-XEuEVhTTzc15GiT2-KLTX**
-
-## 🏗️ Engenharia de Prompts e "Cicatrizes"
-Documentar o processo é tão importante quanto o resultado. Aqui estão os testes realizados:
 
 ## 📖 Miniguia de Estudo (Entrega Final)
 
