@@ -1,31 +1,4 @@
 # guia-estudos-metodos-quantitativos
-Breve resumo sobre a matéria a ser estudada **Métodos Quantitativos na faculdade de Ciências da Computação**.
-
-# Pesquisa Assistida por IA: Métodos Quantitativos 📊
-Este repositório contém os resultados de uma pesquisa aprofundada sobre os fundamentos e aplicações de **Métodos Quantitativos**, desenvolvida como projeto para o **Bootcamp Lupo - primeiros passos com Inteligência Artificial** na [DIO.me](https://dio.me).
-
-O objetivo foi utilizar a inteligência artificial do Google para organizar e sintetizar materiais acadêmicos da graduação em **Ciência da Computação**, como forma de aprendizado dentro do Bootcamp, aproveitando o tema que está sendo estudado dentro da faculdade. 
-
-## 🎯 Objetivos da Pesquisa
-- Sistematizar conceitos de Programação Linear e Modelagem Matemática.
-- Gerar guias de estudo rápidos para preparação de exames.
-- Explorar a capacidade do NotebookLM em interpretar problemas de otimização.
-
-## 🧠 Ferramentas Utilizadas
-- **Google NotebookLM**: Para análise de fontes, criação de resumos e geração de Audio Overview.
-- **GitHub**: Para versionamento e documentação da pesquisa.
-- **Markdown**: Para estruturação dos relatórios.
-
-## 📂 Estrutura do Repositório
-- [/resumos](./resumos): Notas estruturadas sobre Simplex, Teoria das Filas e Pesquisa Operacional.
-- [/exercicios](./exercicios): Exemplos de problemas de Programação Linear resolvidos durante as sessões.
-- [/audio](./audio): Deep Dive (Podcast) gerado pela IA sobre os temas centrais.
-
-## 📝 Metodologia
-Para esta pesquisa, foram carregados no NotebookLM:
-1. Materiais de aula de Métodos Quantitativos em PDF (Estácio de Sá).
-2. Artigos sobre Métodos Quantitativos, Pesquisa Operacional, Algoritmo Simplex, Modelagem Matemática, Estatística. 
-3. Vídeos selecionados no Youtube sobre o tema.
 
 # Pesquisa Assistida por IA: Métodos Quantitativos 📊
 
@@ -53,7 +26,6 @@ Para alimentar o NotebookLM, selecionei fontes que equilibram teoria e prática:
 6. **Curadoria de Vídeos**: Seleção de aulas do YouTube focadas em resolução de problemas de transportes e estoque
    **https://www.youtube.com/watch?v=EC65VvejhUI**
    **https://www.youtube.com/watch?v=_wJUzN8MoMg&list=PLVWA23fHCKz-XEuEVhTTzc15GiT2-KLTX**
-   
 
 ## 🏗️ Engenharia de Prompts e "Cicatrizes"
 Documentar o processo é tão importante quanto o resultado. Aqui estão os testes realizados:
