@@ -27,6 +27,18 @@ Para alimentar o NotebookLM, selecionei fontes que equilibram teoria e prática:
    **https://www.youtube.com/watch?v=EC65VvejhUI**
    **https://www.youtube.com/watch?v=_wJUzN8MoMg&list=PLVWA23fHCKz-XEuEVhTTzc15GiT2-KLTX**
 
+## 🏗️ Engenharia de Prompts e "Cicatrizes"
+Documentar o processo é tão importante quanto o resultado. Aqui estão os testes realizados:
+
+### Prompts Estratégicos Utilizados:
+* *"Atue como um tutor de Métodos Quantitativos e explique o passo a passo para transformar um problema de negócio em uma função objetivo e suas restrições."*
+* *"Analise os PDFs carregados e crie uma tabela comparativa entre o Método Gráfico e o Método Simplex, destacando quando usar cada um."*
+
+### Troubleshooting (Desafios):
+* **Dificuldade:** Inicialmente, a IA confundiu variáveis de decisão com coeficientes de custo.
+* **Ajuste:** Precisei fornecer um exemplo estruturado de modelagem para que ela entendesse a hierarquia das restrições.
+* **Lição:** A clareza na definição do papel da IA (persona) foi crucial para obter respostas menos genéricas.
+
 ## 📖 Miniguia de Estudo (Entrega Final)
 
 ### Glossário de Conceitos Chave
